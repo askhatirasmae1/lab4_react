@@ -1,68 +1,67 @@
-body {
-  font-family: Arial, sans-serif;
-  background: #fce4ec;
+ body {
   margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
 }
 
-.container {
-  max-width: 500px;
-  margin: 50px auto;
-  background: white;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-}
-
-h1 {
-  text-align: center;
-  color: #d81b60;
-}
-
-form {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
-}
-
-input {
-  flex: 1;
-  padding: 10px;
-  border: 2px solid #f8bbd0;
-  border-radius: 8px;
-}
-
-button {
-  background: #ec407a;
+/* Navbar */
+.navbar {
+  background: #1e293b;
   color: white;
-  border: none;
-  padding: 10px 15px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #d81b60;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-}
-
-li {
-  background: #f8bbd0;
-  margin-bottom: 10px;
-  padding: 10px;
-  border-radius: 8px;
+  padding: 15px 30px;
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
-.completed {
-  text-decoration: line-through;
-  opacity: 0.6;
+.navbar a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-.delete-btn {
-  background: #c2185b;
+/* Container */
+.container {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Cards */
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #38bdf8;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Detail */
+.detail {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
 }
